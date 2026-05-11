@@ -1,4 +1,4 @@
-<h1 align="center">Cypress Avançado — Escola TAT</h1>
+<h1 align="center">Cypress Avançado</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/STATUS-CONCLUÍDO-black?style=for-the-badge&logoColor=white" alt="Status" />
@@ -14,7 +14,7 @@ Repositório com os testes desenvolvidos durante o curso avançado de Cypress da
 </p>
 
 <p align="center">
-Os testes foram escritos contra a aplicação <strong>Hacker Stories</strong> — <a href="https://wlsf82-hacker-stories.web.app/">wlsf82-hacker-stories.web.app</a>, consumindo tanto a API real do Hacker News quanto respostas mockadas via <code>cy.intercept()</code>, o que permitiu testar o frontend de forma isolada do backend.
+Os testes foram escritos contra a aplicação <strong>Hacker Stories</strong> <a href="https://wlsf82-hacker-stories.web.app/">wlsf82-hacker-stories.web.app</a>, consumindo tanto a API real do Hacker News quanto respostas mockadas via <code>cy.intercept()</code>, o que permitiu testar o frontend de forma isolada do backend.
 </p>
 
 ---
